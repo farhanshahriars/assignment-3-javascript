@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Assignment - Expense Calculator & Book List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <!-- TASK 1: Expense Calculator -->
+  <div class="card">
+    <h2>Task 1: Expense Calculator</h2>
+    <p class="subtitle">Using reduce() method + DOM + Validation</p>
+    
+    <div class="input-group">
+      <input type="text" id="expenseInput" placeholder="Enter expense amount (e.g., 500)" autocomplete="off">
+      <button id="addExpenseBtn">Add Expense</button>
+    </div>
+    
+    <div id="expenseList" class="expense-list">
+      <div class="empty-message">No expenses added yet</div>
+    </div>
+    
+    <div class="total" id="totalDisplay">
+      Total: 0
+    </div>
+  </div>
+
+  <!-- TASK 2: Book List App -->
+  <div class="card">
+    <h2>Task 2: Book List</h2>
+    <p class="subtitle">createElement + Event Bubbling + localStorage</p>
+    
+    <div class="input-group">
+      <input type="text" id="bookName" placeholder="Book Name" autocomplete="off">
+      <input type="text" id="authorName" placeholder="Author Name" autocomplete="off">
+      <button id="addBookBtn">Add Book</button>
+    </div>
+    
+    <div class="table-wrapper">
+      <table id="bookTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Book Name</th>
+            <th>Author</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="bookTableBody">
+          <tr>
+            <td colspan="4" class="empty-message">No books added</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
